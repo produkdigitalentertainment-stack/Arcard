@@ -1,0 +1,17 @@
+{
+  "name": "kartu-astral-ar",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare-web": "node scripts/prepare.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "firebase": "10.12.2",
+    "leaflet": "1.9.4"
+  }
+}

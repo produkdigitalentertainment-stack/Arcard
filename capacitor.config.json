@@ -1,0 +1,7 @@
+{
+  "appId": "com.aldi.kartuastral",
+  "appName": "Kartu Astral",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#0b0820"
+}
